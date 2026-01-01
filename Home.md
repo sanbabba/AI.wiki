@@ -94,3 +94,60 @@ Welcome to the AI wiki!
 5. Agent Memory: [http://lnkd.in/gNFpC542](https://t.co/TxvrpeBMFj)
 
 Repost for your network ♻️
+
+
+
+[Nikki Siapno](https://x.com/NikkiSiapno)
+[@NikkiSiapno](https://x.com/NikkiSiapno)
+·
+[Dec 31, 2025](https://x.com/NikkiSiapno/status/2006355889968861567)
+If you want to become a better software engineer (in 2026),
+
+read these 12 engineering blogs:
+
+1. Meta Engineering
+↳ [https://engineering.fb.com](https://t.co/Gk1odu0G1G)
+
+2. Netflix TechBlog
+↳ [https://netflixtechblog.com](https://t.co/T3StVaZlCB)
+
+3. AWS Architecture
+↳ [https://aws.amazon.com/blogs/architecture](https://t.co/kvBAMbpyvr)
+
+4. Microsoft Engineering
+↳ [https://devblogs.microsoft.com/engineering-at-microsoft](https://t.co/zgLHpGKBRa)
+
+5. Google Research
+↳ [https://research.google/blog](https://t.co/UUM2DzSKQR)
+
+6. Slack Engineering
+↳ [https://slack.engineering](https://t.co/qT1O4xxSoc)
+
+7. Discord Engineering
+↳ [https://discord.com/category/engineering](https://t.co/ne9lNeUeMX)
+
+8. NVIDIA Developer
+↳ [https://developer.nvidia.com/blog](https://t.co/i9y3zNuNyC)
+
+9. Stripe Engineering
+↳ [https://stripe.com/blog/engineering](https://t.co/w8c7fcJKgj)
+
+10. Uber Engineering
+↳ [https://uber.com/en-AU/blog/perth/engineering](https://t.co/beFKMaK5r1)
+
+11. Cloudflare Blog
+↳ [https://blog.cloudflare.com/tag/engineering](https://t.co/oSp5ALRFPT)
+
+12. GitHub Engineering
+↳ [https://github.blog/engineering](https://t.co/83WGnNkagK)
+
+What other blogs should be on this list?
+
+--
+👋 PS: Want my System Design Handbook for free? 
+Want my Architecture Patterns Playbook for free?
+Join my newsletter with 26,501+ software engineers: [https://lucode.co/luc-newsletter-lm1-x](https://t.co/OQtXb4zMoe)
+
+--
+
+https://blog.levelupcoding.com
